@@ -15,6 +15,7 @@ else:
                 brOtl += 1
         n = int(input(""))
     sredenUspeh = sum/br
+    sredenUspeh = round(sredenUspeh,2)
     print("sredenUspeh:",sredenUspeh)
     print("br Otlichni:",brOtl)
     
